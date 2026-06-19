@@ -1,0 +1,233 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Navbar Section */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #ffffff;
+    border-bottom: 2px solid #333;
+}
+
+.logo, .login-btn {
+    font-weight: bold;
+    border: 2px solid #333;
+    padding: 8px 16px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+/* Slider Section */
+.slider-section {
+    height: 250px;
+    background: #eaeaea;
+    border: 2px solid #333;
+    margin: 10px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Section Headings */
+.section-heading {
+    text-align: center;
+    display: table;
+    margin: 0 auto 20px auto;
+    border: 2px solid #333;
+    padding: 5px 30px;
+    background: #fff;
+}
+
+/* Four Cards Layout */
+.four-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.simple-card {
+    height: 180px;
+    border: 2px solid #333;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Split Section (Image & Rounded Text Box) */
+.split-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.image-box {
+    height: 300px;
+    border: 2px solid #333;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text-box-rounded {
+    height: 300px;
+    border: 2px solid #333;
+    border-radius: 40px;
+    padding: 40px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+.action-btn {
+    align-self: flex-start;
+    padding: 8px 20px;
+    border: 2px solid #333;
+    background: #fff;
+    cursor: pointer;
+}
+
+/* Carousel / 3 Rounded Cards Section */
+.carousel-wrapper {
+    display: flex;
+    align-items: center;
+    border: 2px solid #333;
+    padding: 20px;
+    background: #fff;
+}
+
+.carousel-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    flex-grow: 1;
+    margin: 0 15px;
+}
+
+.rounded-card {
+    height: 200px;
+    border: 2px solid #333;
+    border-radius: 25px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.arrow-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 10px;
+}
+
+/* Map Section */
+.map-box {
+    height: 250px;
+    border: 2px solid #333;
+    border-radius: 40px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contact Form Section */
+.section-heading-outline {
+    text-align: center;
+    border: 2px solid #333;
+    max-width: 400px;
+    margin: 0 auto 15px auto;
+    padding: 5px;
+    background: #fff;
+}
+
+.form-container-rounded {
+    max-width: 500px;
+    margin: 0 auto;
+    border: 2px solid #333;
+    border-radius: 40px;
+    padding: 40px 30px;
+    background: #fff;
+    position: relative;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: inline-block;
+    border: 2px solid #333;
+    padding: 2px 10px;
+    margin-bottom: 5px;
+    background: #fff;
+    font-size: 14px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #333;
+    font-size: 16px;
+    outline: none;
+}
+
+.form-submit-btn {
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 2px solid #333;
+    background: #fff;
+    padding: 8px 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Footer Section */
+.main-footer {
+    margin-top: 60px;
+    height: 200px;
+    border-top: 2px solid #333;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-footer h1 {
+    font-size: 60px;
+    font-weight: normal;
+}
